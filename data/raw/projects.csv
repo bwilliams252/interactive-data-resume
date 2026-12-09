@@ -1,0 +1,2 @@
+project_id,project_name,description,role_focus,github_url,completion_date
+1,interactive-data-resume,"Automated data engineering resume pipeline using R, Python, SQLite, GitHub Actions, and Streamlit.",Data Engineering,https://github.com/bwilliams06/interactive-data-resume,2027-01
