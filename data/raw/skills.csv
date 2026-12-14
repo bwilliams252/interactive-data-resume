@@ -3,4 +3,4 @@ skill_id,skill_name,category,proficiency_level,project_id
 2,Python,Programming,Intermediate,1
 3,R,Programming,Intermediate,1
 4,Git & GitHub,DevOps/Tools,Intermediate,1
-5,Power BI,BI & Visualization,Intermediate,2
+5,Power BI,BI & Visualization,Intermediate,1
