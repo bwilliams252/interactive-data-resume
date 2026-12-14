@@ -1,3 +1,4 @@
-edu_id,institution,degree,major_minor,start_date,end_date,status
-1,North Carolina Wesleyan University,B.S.,"Computer Information Systems (Minor: Data Analytics)",2023-08,2027-05,In Progress
-2,North Carolina Wesleyan University,M.S.,Information Technology Management,2027-08,2028-05,Planned
+edu_id,institution,degree,major_minor,start_date,end_date,status,GPA
+1,College of The Albemarle,A.S.,"Associate of Science",08/2022,05/2024,Completed,4.0
+2,North Carolina Wesleyan University,B.S.,"Computer Information Systems (Minor: Data Analytics)",08/2024,05/2027,In Progress, 3.97
+3,North Carolina Wesleyan University,M.S.,Information Technology Management,08/2027,05/2028,Planned
